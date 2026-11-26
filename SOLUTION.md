@@ -24,3 +24,12 @@ The tests pass with AddressSanitizer and UndefinedBehaviorSanitizer.
 
 The supplied submission CLI was repaired by adding its missing `submit_code`
 method. No provided local test data was available at the advertised path.
+
+## Judge result
+
+- Submission: 879457 (C++, problem 2493).
+- Submitted implementation commit: 362e82423e61ba1448a9ec881fcef5f97e53db77.
+- Result: Accepted, all 13 test points and all 8 groups passed.
+- Score: 130/130; one of five allowed attempts used.
+- Reported maximum memory: 47,337,472 bytes.
+- The repository was unchanged throughout submission and result checking.
