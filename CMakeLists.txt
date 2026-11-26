@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.10)
+project(MyString LANGUAGES CXX)
+add_executable(code tests/test_string.cpp)
+target_include_directories(code PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+target_compile_features(code PRIVATE cxx_std_11)
+enable_testing()
+add_test(NAME string_tests COMMAND code)
